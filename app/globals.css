@@ -105,6 +105,14 @@ tbody td:nth-child(3) { min-width: 145px; }
 .status-needs_check .status-dot { border-color: #555; background: #999; }
 .row-note { display: block; max-width: 360px; margin-top: 5px; color: #777; font-size: 10px; line-height: 1.5; }
 .date-cell { color: #555; font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.participation-summary { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 17px 20px; border-top: 1px solid #ededed; background: #fafafa; }
+.participation-heading .course-kicker { margin-bottom: 4px; }
+.participation-heading > p:last-child { margin: 0; color: #777; font-size: 10px; }
+.participation-summary dl { display: flex; gap: 8px; margin: 0; }
+.participation-summary dl > div { min-width: 92px; padding: 10px 12px; border: 1px solid #e2e2e2; border-radius: 7px; background: #fff; }
+.participation-summary dt { color: #777; font-size: 10px; }
+.participation-summary dd { margin: 2px 0 0; font-size: 19px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -.03em; }
+.participation-summary dd span { margin-left: 3px; color: #777; font-size: 10px; font-weight: 500; }
 .receipt-note { margin: 14px 1px 0; color: #777; font-size: 11px; line-height: 1.6; }
 .empty-state { display: grid; min-height: 170px; place-content: center; justify-items: center; border: 1px solid var(--line); border-radius: 9px; color: #777; font-size: 13px; }
 .empty-state p { margin: 9px 0 0; }
@@ -137,6 +145,9 @@ tbody td:nth-child(3) { min-width: 145px; }
   tbody td:nth-child(3) { min-width: 101px; width: 33%; }
   .assignment-number { font-size: 11px; }
   .date-cell { font-size: 10px; white-space: normal; line-height: 1.6; }
+  .participation-summary { align-items: flex-start; flex-direction: column; gap: 12px; padding: 15px 16px; }
+  .participation-summary dl { width: 100%; }
+  .participation-summary dl > div { flex: 1; min-width: 0; }
   .footer { padding: 16px 19px; }
 }
 

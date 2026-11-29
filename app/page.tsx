@@ -14,6 +14,10 @@ type Assignment = {
 type Course = {
   name: string;
   section: string;
+  participation: {
+    presentation: number;
+    moderator: number;
+  } | null;
   assignments: Assignment[];
 };
 
@@ -262,6 +266,24 @@ export default function Home({ request = fetch }: { request?: typeof fetch } = {
                     </tbody>
                   </table>
                 </div>
+                {course.participation && (
+                  <section className="participation-summary" aria-label="확정 수업 참여 기록">
+                    <div className="participation-heading">
+                      <p className="course-kicker">수업 참여</p>
+                      <p>명부와 일치한 확정 기록</p>
+                    </div>
+                    <dl>
+                      <div>
+                        <dt>발표</dt>
+                        <dd>{course.participation.presentation}<span>회</span></dd>
+                      </div>
+                      <div>
+                        <dt>사회자</dt>
+                        <dd>{course.participation.moderator}<span>회</span></dd>
+                      </div>
+                    </dl>
+                  </section>
+                )}
               </article>
             ))}
 

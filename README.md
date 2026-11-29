@@ -2,7 +2,7 @@
 
 학생용 페이지: [Extra Credit 제출 조회](https://vida-holgada.github.io/extra-credit-check-2026-2/)
 
-2026-2 과학기술과문명(31004·31005)과 인공지능과현대사회(31001)의 Extra Credit #1–#5 제출 여부와 제출 메일 수신 시각을 조회합니다. 성적이나 점수를 조회하지 않습니다.
+2026-2 과학기술과문명(31004·31005)과 인공지능과현대사회(31001)의 Extra Credit #1–#5 제출 여부와 제출 메일 수신 시각을 조회합니다. 과학기술과문명은 명부와 일치한 발표·사회자 횟수도 함께 표시합니다. 성적이나 점수를 조회하지 않습니다.
 
 ## GitHub Pages 배포
 
@@ -18,10 +18,10 @@ npm run preview:pages
 
 ## 제출 기록 갱신
 
-원본 정리 JSON으로 로컬 `.dev.vars`를 생성한 다음 다시 빌드합니다.
+원본 정리 JSON 또는 수업 참여 관리 HTML로 로컬 `.dev.vars`를 생성한 다음 다시 빌드합니다.
 
 ```sh
-node scripts/prepare-receipts.mjs <local-source.json> .dev.vars
+node scripts/prepare-receipts.mjs <local-source.json|participation.html> .dev.vars
 npm run build:pages
 ```
 
