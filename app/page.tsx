@@ -217,7 +217,7 @@ export default function Home({ request = fetch }: { request?: typeof fetch } = {
                 <p className="eyebrow">조회 결과</p>
                 <h2>내 제출 현황</h2>
               </div>
-              <p className="as-of">조회 기준 <time dateTime={result.asOf}>{formatDate(result.asOf)}</time></p>
+              <p className="as-of">기록 갱신 <time dateTime={result.asOf}>{formatDate(result.asOf)}</time></p>
             </div>
 
             {result.courses.length === 0 ? (

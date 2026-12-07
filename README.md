@@ -19,6 +19,7 @@ npm run preview:pages
 ## 제출 기록 갱신
 
 원본 정리 JSON 또는 수업 참여 관리 HTML로 로컬 `.dev.vars`를 생성한 다음 다시 빌드합니다.
+`asOf`에는 공개 조회 자료를 다시 생성한 날짜를 기록합니다. 제출 여부는 각 항목에서 확인된 수신 기록으로 판단합니다.
 
 ```sh
 node scripts/prepare-receipts.mjs <local-source.json|participation.html> .dev.vars
